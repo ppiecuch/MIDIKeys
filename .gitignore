@@ -1,0 +1,15 @@
+# Build output
+build/
+*.dmg
+
+# Xcode
+*.xcuserstate
+xcuserdata/
+DerivedData/
+*.xcbkptlist
+
+# Notarization config (contains credentials)
+.build-config
+
+# macOS
+.DS_Store

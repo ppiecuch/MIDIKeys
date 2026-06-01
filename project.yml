@@ -1,0 +1,88 @@
+name: MIDIKeys
+options:
+  bundleIdPrefix: com.komsoft
+  deploymentTarget:
+    macOS: "13.0"
+  xcodeVersion: "15.0"
+  createIntermediateGroups: true
+
+settings:
+  base:
+    PRODUCT_NAME: MIDIKeys
+    SWIFT_VERSION: "5.9"
+    MACOSX_DEPLOYMENT_TARGET: "13.0"
+    ENABLE_HARDENED_RUNTIME: YES
+    CODE_SIGN_STYLE: Automatic
+    MARKETING_VERSION: "1.3"
+    CURRENT_PROJECT_VERSION: "19"
+
+targets:
+  MIDIKeys:
+    type: application
+    platform: macOS
+    sources:
+      - path: MIDIKeys
+        excludes:
+          - "**/*.md"
+    info:
+      path: MIDIKeys/Info.plist
+      properties:
+        CFBundleName: MIDIKeys
+        CFBundleDisplayName: MIDIKeys
+        CFBundleIdentifier: com.komsoft.MIDIKeys
+        CFBundleShortVersionString: "$(MARKETING_VERSION)"
+        CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
+        LSUIElement: true           # hide from Dock – menubar-only app
+        NSHighResolutionCapable: true
+        NSSupportsAutomaticTermination: false
+        NSSupportsSuddenTermination: false
+        NSHumanReadableCopyright: "Copyright © 2025–2026 KomSoft Oprogramowanie"
+        LSApplicationCategoryType: "public.app-category.productivity"
+        NSAppleEventsUsageDescription: "MIDIKeys uses Apple Events for system control fallbacks."
+    entitlements:
+      path: MIDIKeys/MIDIKeys.entitlements
+      properties:
+        com.apple.security.automation.apple-events: true
+        com.apple.security.cs.allow-jit: false
+        com.apple.security.cs.allow-unsigned-executable-memory: false
+        com.apple.security.cs.disable-library-validation: false
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.komsoft.MIDIKeys
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        LD_RUNPATH_SEARCH_PATHS: "@executable_path/../Frameworks"
+      configs:
+        Debug:
+          CONFIGURATION: Debug
+          DEBUG_INFORMATION_FORMAT: dwarf
+          SWIFT_OPTIMIZATION_LEVEL: "-Onone"
+          SWIFT_ACTIVE_COMPILATION_CONDITIONS: DEBUG
+        Release:
+          CONFIGURATION: Release
+          DEBUG_INFORMATION_FORMAT: dwarf-with-dsym
+          SWIFT_OPTIMIZATION_LEVEL: "-O"
+          ENABLE_HARDENED_RUNTIME: YES
+    dependencies:
+      - sdk: CoreMIDI.framework
+      - sdk: CoreAudio.framework
+      - sdk: AudioToolbox.framework
+      - sdk: IOKit.framework
+      - sdk: AppKit.framework
+      - sdk: ServiceManagement.framework
+    preBuildScripts:
+      - name: Generate Build Info
+        script: |
+          if [ -x "${SRCROOT}/MIDIKeys/xcode-build-script.sh" ]; then
+            "${SRCROOT}/MIDIKeys/xcode-build-script.sh"
+          fi
+        basedOnDependencyAnalysis: false
+
+schemes:
+  MIDIKeys:
+    build:
+      targets:
+        MIDIKeys: all
+    run:
+      config: Debug
+    archive:
+      config: Release

@@ -1,0 +1,505 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 51;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0BAB3F5FEFF7FA011B8BF2B1 /* MIDIKeysApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D30A0C0E4ED038BA2A76FD9 /* MIDIKeysApp.swift */; };
+		259B96D08C16BCB062F70F5A /* MappingEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07D718C0105E812E333E5582 /* MappingEditorView.swift */; };
+		2CEA83745E7C93D090C2766D /* MIDIManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B174C39C7491A8DFB618AECC /* MIDIManager.swift */; };
+		2EA33C384A824DEDF1299BF1 /* AudioActions.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC736FEDE3E29C796B70C458 /* AudioActions.swift */; };
+		2FCFB71B8626CFDB3169DBD5 /* BrightnessActions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2DDB53823C679876C50D7920 /* BrightnessActions.swift */; };
+		35F0E924A0A913FBECD23148 /* AudioToolbox.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A90224C396531C6BC935CB5B /* AudioToolbox.framework */; };
+		38F56679C723851767249DE1 /* MediaKeyActions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 08A33195341E66E1F43670C5 /* MediaKeyActions.swift */; };
+		47EDEA07486427EC755AB77B /* xcode-build-script.sh in Resources */ = {isa = PBXBuildFile; fileRef = 0E6FB69825C6330E769ADD65 /* xcode-build-script.sh */; };
+		481636A7CEF4FC8737DBF171 /* CoreAudio.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D33EC1F207327A546982C9F2 /* CoreAudio.framework */; };
+		4B097D24D84F8517246B19DB /* AppKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 0AFE6E5092C8BDE3D2E4F046 /* AppKit.framework */; };
+		50CB0B9BE656FCC7228855D1 /* KeyboardActions.swift in Sources */ = {isa = PBXBuildFile; fileRef = D6A734FE01EEE96090B5CBDD /* KeyboardActions.swift */; };
+		51EE8FD2313683D5ED9B822E /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6C69F870D5BC63EA25C8992F /* ContentView.swift */; };
+		5C6D10615C1EF3CF700E129A /* DeviceSelectorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 063D766EF8BA1FB09E5D744F /* DeviceSelectorView.swift */; };
+		65804E05D3425A9A7EB60A78 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04D6CF189BA693BDFB24A606 /* SettingsView.swift */; };
+		66AAC4629EE6A48891F70E14 /* MIDIEvent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76F939CFCE824F714428E986 /* MIDIEvent.swift */; };
+		721EAFDAE78E77CB81DE352F /* PopoverEventManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 923BAA14FF7BAE116BA89C83 /* PopoverEventManager.swift */; };
+		722D1871357F7B74FB1C6CA5 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 59D9469EDF35DBA8894253D2 /* AppDelegate.swift */; };
+		7351E7F47D3147FBEDC60CD2 /* LaunchAtLoginHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 95C20FDC4BFB348431445DF3 /* LaunchAtLoginHelper.swift */; };
+		8D4CCD0498C8A19CB8A667E4 /* MIDIMapping.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23E347D7A60C8F427BB9B344 /* MIDIMapping.swift */; };
+		9B043A3441B8044E6788ED90 /* IOKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 091EA05F6223BA699E075B2D /* IOKit.framework */; };
+		A3790133FAEF2634E2E9B03D /* ToolbarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2314A298E03BE3F26FFF69D1 /* ToolbarView.swift */; };
+		B345568EE9DACE05662BF5E4 /* MappingStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A625A1DC48CF966AC8C6FB05 /* MappingStore.swift */; };
+		C2B292628FDB58C2E34631F2 /* Credits.rtf in Resources */ = {isa = PBXBuildFile; fileRef = 52F5500F91C5E5E544B3D287 /* Credits.rtf */; };
+		D0CC8AEABEEF1E6E71D3F016 /* CoreMIDI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 951A3452E8C2BB3EDA5E4220 /* CoreMIDI.framework */; };
+		D0E075F5190FFF693600E04B /* MappingRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B72696EA7D1797C97A57AA19 /* MappingRowView.swift */; };
+		D43C8E66EF1DAD3D019C57CD /* ServiceManagement.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 6FC41DF1FD200F97DF7216BB /* ServiceManagement.framework */; };
+		E7FB8C26BBA78078D23BB217 /* AccessibilityBanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = 085C9C2A3508379246802611 /* AccessibilityBanner.swift */; };
+		F95FCCC28E9B6B38EF0B36F9 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 59B07AB029CA572D32B0231B /* Assets.xcassets */; };
+		FCDB55904B21A26E9235E14D /* ActionExecutor.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5988E206C083E264492F106 /* ActionExecutor.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		04D6CF189BA693BDFB24A606 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		059107FEC872EB4A55FCD6E1 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		063D766EF8BA1FB09E5D744F /* DeviceSelectorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceSelectorView.swift; sourceTree = "<group>"; };
+		07D718C0105E812E333E5582 /* MappingEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MappingEditorView.swift; sourceTree = "<group>"; };
+		085C9C2A3508379246802611 /* AccessibilityBanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccessibilityBanner.swift; sourceTree = "<group>"; };
+		08A33195341E66E1F43670C5 /* MediaKeyActions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MediaKeyActions.swift; sourceTree = "<group>"; };
+		091EA05F6223BA699E075B2D /* IOKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = IOKit.framework; path = System/Library/Frameworks/IOKit.framework; sourceTree = SDKROOT; };
+		0AFE6E5092C8BDE3D2E4F046 /* AppKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AppKit.framework; path = System/Library/Frameworks/AppKit.framework; sourceTree = SDKROOT; };
+		0E6FB69825C6330E769ADD65 /* xcode-build-script.sh */ = {isa = PBXFileReference; lastKnownFileType = text.script.sh; path = "xcode-build-script.sh"; sourceTree = "<group>"; };
+		2314A298E03BE3F26FFF69D1 /* ToolbarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToolbarView.swift; sourceTree = "<group>"; };
+		23E347D7A60C8F427BB9B344 /* MIDIMapping.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MIDIMapping.swift; sourceTree = "<group>"; };
+		2DDB53823C679876C50D7920 /* BrightnessActions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BrightnessActions.swift; sourceTree = "<group>"; };
+		3D30A0C0E4ED038BA2A76FD9 /* MIDIKeysApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MIDIKeysApp.swift; sourceTree = "<group>"; };
+		52F5500F91C5E5E544B3D287 /* Credits.rtf */ = {isa = PBXFileReference; lastKnownFileType = text.rtf; path = Credits.rtf; sourceTree = "<group>"; };
+		59B07AB029CA572D32B0231B /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		59D9469EDF35DBA8894253D2 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		6C69F870D5BC63EA25C8992F /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		6FC41DF1FD200F97DF7216BB /* ServiceManagement.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ServiceManagement.framework; path = System/Library/Frameworks/ServiceManagement.framework; sourceTree = SDKROOT; };
+		76F939CFCE824F714428E986 /* MIDIEvent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MIDIEvent.swift; sourceTree = "<group>"; };
+		8666EE5B070B00178B961FFE /* MIDIKeys.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = MIDIKeys.entitlements; sourceTree = "<group>"; };
+		923BAA14FF7BAE116BA89C83 /* PopoverEventManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PopoverEventManager.swift; sourceTree = "<group>"; };
+		951A3452E8C2BB3EDA5E4220 /* CoreMIDI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreMIDI.framework; path = System/Library/Frameworks/CoreMIDI.framework; sourceTree = SDKROOT; };
+		95C20FDC4BFB348431445DF3 /* LaunchAtLoginHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchAtLoginHelper.swift; sourceTree = "<group>"; };
+		A625A1DC48CF966AC8C6FB05 /* MappingStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MappingStore.swift; sourceTree = "<group>"; };
+		A90224C396531C6BC935CB5B /* AudioToolbox.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AudioToolbox.framework; path = System/Library/Frameworks/AudioToolbox.framework; sourceTree = SDKROOT; };
+		B174C39C7491A8DFB618AECC /* MIDIManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MIDIManager.swift; sourceTree = "<group>"; };
+		B72696EA7D1797C97A57AA19 /* MappingRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MappingRowView.swift; sourceTree = "<group>"; };
+		C4054AF25D90CEE9C2C2440D /* MIDIKeys.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MIDIKeys.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D33EC1F207327A546982C9F2 /* CoreAudio.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreAudio.framework; path = System/Library/Frameworks/CoreAudio.framework; sourceTree = SDKROOT; };
+		D6A734FE01EEE96090B5CBDD /* KeyboardActions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyboardActions.swift; sourceTree = "<group>"; };
+		E5988E206C083E264492F106 /* ActionExecutor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActionExecutor.swift; sourceTree = "<group>"; };
+		FC736FEDE3E29C796B70C458 /* AudioActions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioActions.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		51F6D62F35DA661CEA5011F7 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D0CC8AEABEEF1E6E71D3F016 /* CoreMIDI.framework in Frameworks */,
+				481636A7CEF4FC8737DBF171 /* CoreAudio.framework in Frameworks */,
+				35F0E924A0A913FBECD23148 /* AudioToolbox.framework in Frameworks */,
+				9B043A3441B8044E6788ED90 /* IOKit.framework in Frameworks */,
+				4B097D24D84F8517246B19DB /* AppKit.framework in Frameworks */,
+				D43C8E66EF1DAD3D019C57CD /* ServiceManagement.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		2B381D3001C8340CAC891CD1 /* MIDI */ = {
+			isa = PBXGroup;
+			children = (
+				76F939CFCE824F714428E986 /* MIDIEvent.swift */,
+				B174C39C7491A8DFB618AECC /* MIDIManager.swift */,
+			);
+			path = MIDI;
+			sourceTree = "<group>";
+		};
+		33FF2E1EFC610066C08838E8 /* Mapping */ = {
+			isa = PBXGroup;
+			children = (
+				A625A1DC48CF966AC8C6FB05 /* MappingStore.swift */,
+				23E347D7A60C8F427BB9B344 /* MIDIMapping.swift */,
+			);
+			path = Mapping;
+			sourceTree = "<group>";
+		};
+		5DE20ECC1FB29E460B0DEFD0 /* Support */ = {
+			isa = PBXGroup;
+			children = (
+				95C20FDC4BFB348431445DF3 /* LaunchAtLoginHelper.swift */,
+				923BAA14FF7BAE116BA89C83 /* PopoverEventManager.swift */,
+			);
+			path = Support;
+			sourceTree = "<group>";
+		};
+		61401444AD12F29206F6C067 = {
+			isa = PBXGroup;
+			children = (
+				716895F939A8FBCC7F37C526 /* MIDIKeys */,
+				80E6A26FA063ED0DBF4ABF63 /* Frameworks */,
+				68ADD6976293604B2ED8DBB0 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		68ADD6976293604B2ED8DBB0 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C4054AF25D90CEE9C2C2440D /* MIDIKeys.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		716895F939A8FBCC7F37C526 /* MIDIKeys */ = {
+			isa = PBXGroup;
+			children = (
+				59B07AB029CA572D32B0231B /* Assets.xcassets */,
+				52F5500F91C5E5E544B3D287 /* Credits.rtf */,
+				059107FEC872EB4A55FCD6E1 /* Info.plist */,
+				8666EE5B070B00178B961FFE /* MIDIKeys.entitlements */,
+				0E6FB69825C6330E769ADD65 /* xcode-build-script.sh */,
+				B09503C9CE7B3C169F06AE5C /* Actions */,
+				86643F7BCE0ABF9528783C63 /* App */,
+				33FF2E1EFC610066C08838E8 /* Mapping */,
+				2B381D3001C8340CAC891CD1 /* MIDI */,
+				5DE20ECC1FB29E460B0DEFD0 /* Support */,
+				7C20A369B107A26BFF100B65 /* UI */,
+			);
+			path = MIDIKeys;
+			sourceTree = "<group>";
+		};
+		7C20A369B107A26BFF100B65 /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				085C9C2A3508379246802611 /* AccessibilityBanner.swift */,
+				6C69F870D5BC63EA25C8992F /* ContentView.swift */,
+				063D766EF8BA1FB09E5D744F /* DeviceSelectorView.swift */,
+				07D718C0105E812E333E5582 /* MappingEditorView.swift */,
+				B72696EA7D1797C97A57AA19 /* MappingRowView.swift */,
+				04D6CF189BA693BDFB24A606 /* SettingsView.swift */,
+				2314A298E03BE3F26FFF69D1 /* ToolbarView.swift */,
+			);
+			path = UI;
+			sourceTree = "<group>";
+		};
+		80E6A26FA063ED0DBF4ABF63 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				0AFE6E5092C8BDE3D2E4F046 /* AppKit.framework */,
+				A90224C396531C6BC935CB5B /* AudioToolbox.framework */,
+				D33EC1F207327A546982C9F2 /* CoreAudio.framework */,
+				951A3452E8C2BB3EDA5E4220 /* CoreMIDI.framework */,
+				091EA05F6223BA699E075B2D /* IOKit.framework */,
+				6FC41DF1FD200F97DF7216BB /* ServiceManagement.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		86643F7BCE0ABF9528783C63 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				59D9469EDF35DBA8894253D2 /* AppDelegate.swift */,
+				3D30A0C0E4ED038BA2A76FD9 /* MIDIKeysApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		B09503C9CE7B3C169F06AE5C /* Actions */ = {
+			isa = PBXGroup;
+			children = (
+				E5988E206C083E264492F106 /* ActionExecutor.swift */,
+				FC736FEDE3E29C796B70C458 /* AudioActions.swift */,
+				2DDB53823C679876C50D7920 /* BrightnessActions.swift */,
+				D6A734FE01EEE96090B5CBDD /* KeyboardActions.swift */,
+				08A33195341E66E1F43670C5 /* MediaKeyActions.swift */,
+			);
+			path = Actions;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		39A37C75B2C323F4493DF293 /* MIDIKeys */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9D57DE8F5E0D6B242D003745 /* Build configuration list for PBXNativeTarget "MIDIKeys" */;
+			buildPhases = (
+				EC7B6D9E2E5682791F1ED85E /* Generate Build Info */,
+				1DC135CE455143EF9E82ABF8 /* Sources */,
+				8AB106A92E8FBAA30A8B2204 /* Resources */,
+				51F6D62F35DA661CEA5011F7 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MIDIKeys;
+			productName = MIDIKeys;
+			productReference = C4054AF25D90CEE9C2C2440D /* MIDIKeys.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A8DACFC671419E823C4FBE18 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					39A37C75B2C323F4493DF293 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 1CED51C91D912B7ECDA0C4FC /* Build configuration list for PBXProject "MIDIKeys" */;
+			compatibilityVersion = "Xcode 11.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 61401444AD12F29206F6C067;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				39A37C75B2C323F4493DF293 /* MIDIKeys */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		8AB106A92E8FBAA30A8B2204 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F95FCCC28E9B6B38EF0B36F9 /* Assets.xcassets in Resources */,
+				C2B292628FDB58C2E34631F2 /* Credits.rtf in Resources */,
+				47EDEA07486427EC755AB77B /* xcode-build-script.sh in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		EC7B6D9E2E5682791F1ED85E /* Generate Build Info */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Generate Build Info";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "if [ -x \"${SRCROOT}/MIDIKeys/xcode-build-script.sh\" ]; then\n  \"${SRCROOT}/MIDIKeys/xcode-build-script.sh\"\nfi\n";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1DC135CE455143EF9E82ABF8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E7FB8C26BBA78078D23BB217 /* AccessibilityBanner.swift in Sources */,
+				FCDB55904B21A26E9235E14D /* ActionExecutor.swift in Sources */,
+				722D1871357F7B74FB1C6CA5 /* AppDelegate.swift in Sources */,
+				2EA33C384A824DEDF1299BF1 /* AudioActions.swift in Sources */,
+				2FCFB71B8626CFDB3169DBD5 /* BrightnessActions.swift in Sources */,
+				51EE8FD2313683D5ED9B822E /* ContentView.swift in Sources */,
+				5C6D10615C1EF3CF700E129A /* DeviceSelectorView.swift in Sources */,
+				50CB0B9BE656FCC7228855D1 /* KeyboardActions.swift in Sources */,
+				7351E7F47D3147FBEDC60CD2 /* LaunchAtLoginHelper.swift in Sources */,
+				66AAC4629EE6A48891F70E14 /* MIDIEvent.swift in Sources */,
+				0BAB3F5FEFF7FA011B8BF2B1 /* MIDIKeysApp.swift in Sources */,
+				2CEA83745E7C93D090C2766D /* MIDIManager.swift in Sources */,
+				8D4CCD0498C8A19CB8A667E4 /* MIDIMapping.swift in Sources */,
+				259B96D08C16BCB062F70F5A /* MappingEditorView.swift in Sources */,
+				D0E075F5190FFF693600E04B /* MappingRowView.swift in Sources */,
+				B345568EE9DACE05662BF5E4 /* MappingStore.swift in Sources */,
+				38F56679C723851767249DE1 /* MediaKeyActions.swift in Sources */,
+				721EAFDAE78E77CB81DE352F /* PopoverEventManager.swift in Sources */,
+				65804E05D3425A9A7EB60A78 /* SettingsView.swift in Sources */,
+				A3790133FAEF2634E2E9B03D /* ToolbarView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		50285B157AF7144DE4F8007F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = MIDIKeys/MIDIKeys.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				CONFIGURATION = Debug;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				INFOPLIST_FILE = MIDIKeys/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/../Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = com.komsoft.MIDIKeys;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		6BAF7812174CF8690580A0AF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 19;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MARKETING_VERSION = 1.3;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = MIDIKeys;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		D9A46FB1798CDECC5FAA93FC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = MIDIKeys/MIDIKeys.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				CONFIGURATION = Release;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_HARDENED_RUNTIME = YES;
+				INFOPLIST_FILE = MIDIKeys/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/../Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = com.komsoft.MIDIKeys;
+				SDKROOT = macosx;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+			name = Release;
+		};
+		F1234F4EB89A71A3CBBEE944 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 19;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MARKETING_VERSION = 1.3;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = MIDIKeys;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1CED51C91D912B7ECDA0C4FC /* Build configuration list for PBXProject "MIDIKeys" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6BAF7812174CF8690580A0AF /* Debug */,
+				F1234F4EB89A71A3CBBEE944 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		9D57DE8F5E0D6B242D003745 /* Build configuration list for PBXNativeTarget "MIDIKeys" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				50285B157AF7144DE4F8007F /* Debug */,
+				D9A46FB1798CDECC5FAA93FC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A8DACFC671419E823C4FBE18 /* Project object */;
+}

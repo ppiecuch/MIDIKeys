@@ -1,0 +1,4 @@
+# Copy to .build-config and fill in your values
+TEAM_ID="XXXXXXXXXX"
+BUNDLE_ID="com.yourname.MIDIKeys"
+NOTARIZE_PROFILE="midikeys-notary"
